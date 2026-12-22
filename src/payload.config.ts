@@ -112,6 +112,10 @@ const plugins: any[] = [
             hidden: false,
           },
         },
+        accessResultOverride: ({ accessKey, accessResult }: { accessKey: string; accessResult: any }) => {
+          if (accessKey === 'read') return true
+          return accessResult
+        },
       },
     },
     tenantField: {

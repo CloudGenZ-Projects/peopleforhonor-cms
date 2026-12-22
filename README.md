@@ -52,7 +52,7 @@ Standalone **Payload CMS 3.0** backend for **MTSC Halifax** and **People for Hon
    npm run db:studio
    ```
 3. **Open in Browser**:
-   👉 **[http://localhost:4983](http://localhost:4983)** (or `http://127.0.0.1:4983`)
+   👉 https://local.drizzle.studio/?host=127.0.0.1&port=4983
 
 ---
 
